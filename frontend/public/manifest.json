@@ -1,0 +1,9 @@
+{
+  "name": "JECRC University Transit",
+  "short_name": "JECRC Bus",
+  "description": "Real-Time College Bus Tracking and Intelligent ETA System for JECRC University",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#3B0D11",
+  "theme_color": "#8B1E24"
+}
